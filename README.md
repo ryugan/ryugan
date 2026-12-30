@@ -18,6 +18,6 @@ Since 2026, I have been working more and more in **agentic engineering**: I fram
 
 ## About this profile
 
-Most of my work is private. The public repositories here are older personal projects and training work.
+Most of my work is private. Here you'll find [shutters-remote](https://github.com/ryugan/shutters-remote), my current side project, along with older personal and training projects.
 
 📫 [LinkedIn](https://www.linkedin.com/in/fabien-deliancourt)
